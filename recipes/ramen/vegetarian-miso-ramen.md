@@ -18,7 +18,7 @@
 - 3–4 cm fresh ginger, sliced
 - 1 piece kombu, approximately 5 × 5 cm
 - 1 tbsp white miso paste (approximately 18 g)
-- 2 tbsp soy sauce (30 ml; Kikkoman gluten-free tamari has been used)
+- 1 tbsp soy sauce (15 ml; Kikkoman gluten-free tamari has been used)
 - 1 tbsp mirin (15 ml)
 - 1 tsp toasted sesame oil (5 ml)
 
@@ -43,7 +43,7 @@ The topping choices were recovered from previous cooking discussions. Exact weig
 2. Remove the kombu after 10 minutes of gentle heating/simmering (remove sooner if the stock approaches a rolling boil). This follows the later user correction rather than the older 20-minute instruction.
 3. Continue gently simmering the remaining aromatics for approximately 30 minutes total. Keep the lid on or partially on to limit evaporation; monitor the volume.
 4. Strain the broth, discarding the onion, garlic and ginger. If substantially reduced, add hot water to restore approximately 1 litre before seasoning.
-5. Stir in the soy sauce, mirin and toasted sesame oil. Taste before adding all the soy if the stock is particularly salty.
+5. Stir in the 1 tbsp soy sauce, mirin and toasted sesame oil. Taste before adding all the soy if the stock is particularly salty.
 6. Take the pan off the boil. Dissolve the tablespoon of white miso in a ladleful of hot broth, then stir it back into the pan. Do not boil after adding miso. Taste; if too salty or tangy, dilute with a little hot water rather than automatically adding more miso.
 
 ### Prepare the toppings and noodles
@@ -68,11 +68,11 @@ Preliminary estimated nutrition per bowl, assuming two equal servings and all br
 | Saturated fat (g) | ~4 |
 | Fibre (g) | ~9 |
 | Sugars (g) | ~14 |
-| Salt (g) | ~7.7–9.7 (illustrative regular-stock scenario) |
+| Salt (g) | ~6.5–8.5 (illustrative regular-stock scenario) |
 
-**Nutrition basis and assumptions (2026-12-09):** 180 g dry noodles, the topping weights above, 30 g unsalted cashews, 15 ml neutral oil, 5 ml sesame oil, 18 g miso, 30 ml tamari, 15 ml mirin and 1 litre prepared stock. The strained aromatics and kombu are excluded from the nutrient sum because the solids are discarded; nutrients extracted into the broth are not quantified. Generic produce and oil values are approximate, not measured; UK-style carbohydrates exclude fibre where possible. Estimated totals for both bowls are about 1,260 kcal, 44 g protein, 170 g carbohydrates and 40 g fat. Actual brands, oil retained, quantities and broth consumed affect these estimates.
+**Nutrition basis and assumptions (2026-12-09):** 180 g dry noodles, the topping weights above, 30 g unsalted cashews, 15 ml neutral oil, 5 ml sesame oil, 18 g miso, 15 ml tamari, 15 ml mirin and 1 litre prepared stock. The strained aromatics and kombu are excluded from the nutrient sum because the solids are discarded; nutrients extracted into the broth are not quantified. Generic produce and oil values are approximate, not measured; UK-style carbohydrates exclude fibre where possible. Estimated totals for both bowls are about 1,260 kcal, 44 g protein, 170 g carbohydrates and 40 g fat. The soy sauce was reduced from 30 ml to 15 ml on 2026-12-09; this subtracts approximately 1.23 g salt per bowl from the previous estimate. Energy and other macronutrient estimates are retained at their original coarse rounding because the change is small and the original ingredient-level calculation is not available. Actual brands, oil retained, quantities and broth consumed affect these estimates.
 
-Salt is particularly uncertain: the example standard stock contains 0.9 g salt per 100 ml (9 g per litre), tamari 16.4 g per 100 ml (4.92 g in 30 ml), and miso about 0.95 g per 18 g. The lower estimate allows for most noodle salt being discarded in the cooking water (manufacturer's Australian formulation reports 43 mg sodium per cooked portion; EU formulation may differ); the upper estimate uses the EU dry noodle label without subtracting cooking losses. Neither is a measurement of the actual recipe. Check the actual stock and noodle labels and consider lower-salt stock if the broth tastes too salty. Dilution changes concentration but not total salt if the entire broth is consumed. Additional nutrients extracted from kombu, especially iodine, are not estimated. Fibre is approximate because not every product label reports it.
+Salt is particularly uncertain: the example standard stock contains 0.9 g salt per 100 ml (9 g per litre), tamari 16.4 g per 100 ml (2.46 g in 15 ml), and miso about 0.95 g per 18 g. The lower estimate allows for most noodle salt being discarded in the cooking water (manufacturer's Australian formulation reports 43 mg sodium per cooked portion; EU formulation may differ); the upper estimate uses the EU dry noodle label without subtracting cooking losses. Neither is a measurement of the actual recipe. Check the actual stock and noodle labels and consider lower-salt stock if the broth tastes too salty. Dilution changes concentration but not total salt if the entire broth is consumed. Additional nutrients extracted from kombu, especially iodine, are not estimated. Fibre is approximate because not every product label reports it.
 
 Reference values consulted (example brands are proxies unless confirmed):
 - [Hakubaku ramen noodles — EU dry noodle label and Australian cooked sodium note](https://hakubaku.com.au/product/ramen/)
@@ -103,6 +103,7 @@ Reference values consulted (example brands are proxies unless confirmed):
 - 2026-11-01: 1 tbsp white miso per litre was confirmed to work; Kikkoman gluten-free soy sauce was used.
 - Later correction: Remove kombu after 10 minutes, rather than the older 20-minute guidance.
 - 2026-12-09: Use ramen noodles (not egg stir-fry noodles) and simply stir-fry the toppings in oil, without a glaze. Latest topping selection: shiitake, red pepper, broccoli, pak choi, spring onion and cashews.
+- 2026-12-09: Reduce soy sauce from 2 tbsp to 1 tbsp per litre of stock at the user's request; all other ingredients remain unchanged. The revised quantity is not yet confirmed by a cooking report.
 - Next time: record the actual noodle brand and dry weight, stock cube brand and dilution, topping weights and oil quantity so the nutrition estimate can be refined.
 
 ## Source
